@@ -1,16 +1,23 @@
-Hi, I'm Oumoussa
-
-A passionate Frontend Engineer who loves building scalable, performant user interfaces.
-
-- 💻 I’ve been into software development since 2020.
-- 🎨 I specialize in JavaScript, Vue.js and TypeScript to create modern, responsive web applications.
-- 🔧 I enjoy crafting tools and libraries that reduce development time and optimize performance.
-- 🌐 I’m always exploring new technologies, frontend patterns, and expanding my backend knowledge.
-
+# Hi, I'm Oumoussa 👋
+ 
+ AI Engineer with more than 4 years of experience building web applications
+ 
+- 💻 I've been into software development since 2020.
+- 🤖 Recently focusing on AI integrations and AI agents built for each team's specific needs.
+- 🎨 Strong frontend background with Vue.js and TypeScript.
+- 🔧 I enjoy building tools and libraries that make developers' work easier.
+- 🌐 Always learning and exploring new tools and ideas.
+ 
 ## 📚 Current Focus
-- Diving deeper into other frontend frameworks like React, Svelte, Solid.js.
-- Learning backend development with Hono, Drizzle ORM, and PostgreSQL.
-- Bringing my open-source ideas to life and making them accessible to the community.
+- Building AI agents and connecting AI models to existing tools and data.
+- Exploring new AI tools, RAG and MCP.
+ 
+## 🌱 Open Source
+- Former member of the Vuetify core team
+- Author of `v3-infinite-loading`
+ 
+## 🛠️ Tech
+TypeScript · JavaScript · Vue.js · Node.js · Python · LLMs · AI Agents · RAG · MCP
 
 ## 📫 Let's Connect!
 - 🌍 Website: [oumoussa.com](https://oumoussa.com/)
